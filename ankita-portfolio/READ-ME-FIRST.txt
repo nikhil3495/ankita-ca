@@ -1,0 +1,40 @@
+ANKITA PABNANI — PORTFOLIO WEBSITE
+==================================
+
+Files ek hi folder me rehni chahiye. Koi subfolder nahi.
+
+--------------------------------------------------------------
+PEHLE YE 6 CHEEZEIN EDIT KARO (index.html me search karo "EDIT #")
+--------------------------------------------------------------
+EDIT #1  Domain      - "nikhil3495.github.io/ankita-ca" ko apne asli URL se replace karo
+                       (index.html + sitemap.xml + robots.txt teeno me)
+EDIT #2  About       - About paragraph apne hisaab se badlo
+EDIT #3  Numbers     - Years / clients / returns wale figures asli daalo
+EDIT #4  EXPERIENCE  - SABSE ZAROORI. Do cards abhi placeholder hain
+                       (firm ka naam, dates, role). [BRACKET] wali har
+                       cheez badlo aur peeli "Update this block" line
+                       delete kar do.
+EDIT #5  Credentials - B.Com / articleship / certification cards
+EDIT #6  LinkedIn    - Footer me LinkedIn URL, ya woh line delete kar do
+
+--------------------------------------------------------------
+LIVE KAISE KARE (~3 min, kuch install nahi karna)
+--------------------------------------------------------------
+1. github.com/new  ->  Repository name kuch bhi (jaise: ankita-ca)
+   -> Public -> Create repository
+2. "uploading an existing file" -> chaaron files drag-drop
+3. Commit changes
+4. Settings -> Pages -> Deploy from a branch -> main -> / (root) -> Save
+5. 2-3 min baad URL mil jayega
+
+Netlify aasan alternative hai: netlify.com/drop pe folder drag-drop,
+turant live, aur custom domain bhi free jud jata hai.
+
+--------------------------------------------------------------
+GOOGLE PE LAANE KE LIYE
+--------------------------------------------------------------
+search.google.com/search-console -> URL prefix -> apna URL -> verify
+-> Sitemaps me "sitemap.xml" submit -> Request Indexing
+
+Phir LinkedIn / Instagram / Justdial / practice ki har listing me
+website link daal dena. Wahi sabse zyada help karta hai.

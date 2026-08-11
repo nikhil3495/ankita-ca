@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nikhil3495.github.io/ankita-ca/sitemap.xml
